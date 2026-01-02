@@ -1,0 +1,46 @@
+[
+  {
+    "username": "muth",
+    "password": "Muthanna1234-",
+    "firstName": "muthanna",
+    "imageURL": "assets/default-user.png",
+    "playlists": [
+      {
+        "name": "TOP",
+        "songs": []
+      }
+    ]
+  },
+  {
+    "username": "rabe3",
+    "password": "Rabe3abu3wad1234-",
+    "firstName": "rabe3",
+    "imageURL": "assets/default-user.png",
+    "playlists": [
+      {
+        "name": "FAVS",
+        "songs": [
+          {
+            "id": "JsWldspi4xs",
+            "title": "אייל גולן – מדע בדיוני (Prod. by Matan Dror)",
+            "image": "https://i.ytimg.com/vi/JsWldspi4xs/mqdefault.jpg",
+            "createdAt": "2025-12-28T20:34:03.919Z"
+          },
+          {
+            "id": "1767036001790",
+            "title": "Symphony No.6 (1st movement)",
+            "image": "assets/mp3-icon.png",
+            "src": "http://localhost:3000/uploads/1767036001620-Symphony No.6 (1st movement).mp3",
+            "isLocal": true
+          },
+          {
+            "id": "rgqHT-iy8kA",
+            "title": "אייל גולן כל החלומות Eyal Golan",
+            "image": "https://i.ytimg.com/vi/rgqHT-iy8kA/mqdefault.jpg",
+            "createdAt": "2025-12-30T13:39:43.865Z"
+          }
+        ]
+      }
+    ]
+  }
+]

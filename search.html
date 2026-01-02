@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMusic - Search</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="user-welcome">
+            <img id="userAvatar" src="" alt="User" class="avatar">
+            <span id="welcomeMsg">Welcome, Guest</span>
+        </div>
+        <nav>
+            <a href="playlists.html" class="nav-link">My Library</a>
+            <button id="logoutBtn" class="btn btn-sm">Logout</button>
+        </nav>
+    </header>
+
+    <div class="container main-content">
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search for songs or artists...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="video-grid">
+        </div>
+    </div>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="playerContainer">
+            </div>
+        </div>
+    </div>
+    <div id="playlistModal" class="modal">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <span class="close-playlist close-modal">&times;</span>
+            <h2>Add to Playlist</h2>
+
+            <p id="selectedVideoTitle" style="margin: 15px 0; font-weight: bold; color: #555;"></p>
+
+            <div class="form-group" style="text-align: left;">
+                <label>Select existing playlist:</label>
+                <select id="playlistSelect" style="width: 100%; padding: 8px; margin-bottom: 10px;">
+                    <option value="">-- Choose Playlist --</option>
+                </select>
+            </div>
+
+            <p style="margin: 10px 0;">- OR -</p>
+
+            <div class="form-group" style="text-align: left;">
+                <label>Create new playlist:</label>
+                <input type="text" id="newPlaylistName" placeholder="Enter new playlist name...">
+            </div>
+
+            <button id="saveToPlaylistBtn" class="btn" style="width: 100%;">Save Song</button>
+        </div>
+    </div>
+    <script src="js/utils.js"></script>
+    <script src="js/youtube.js"></script>
+</body>
+
+</html>

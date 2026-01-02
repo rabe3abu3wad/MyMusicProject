@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMusic - My Library</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="user-welcome">
+            <a href="search.html" style="text-decoration:none; color:inherit;">
+                <i class="fas fa-arrow-left"></i> Back to Search
+            </a>
+        </div>
+        <h2>My Library</h2>
+        <nav>
+            <button id="logoutBtn" class="btn btn-sm">Logout</button>
+        </nav>
+    </header>
+
+    <div class="main-wrapper">
+
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Playlists</h3>
+                <button id="createPlaylistBtn" class="btn-icon" title="New Playlist"><i
+                        class="fas fa-plus"></i></button>
+            </div>
+
+            <button id="uploadMp3Btn" class="action-btn"
+                style="background-color: #28a745; margin-top: 10px; width: 100%; cursor: pointer; border: none; padding: 10px; color: white; border-radius: 5px; font-size: 14px;">
+                <i class="fas fa-upload"></i> Upload MP3
+            </button>
+            <input type="file" id="mp3Input" accept=".mp3" style="display: none;">
+
+            <ul id="playlistList" class="playlist-list">
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <div id="playlistHeader" class="playlist-header" style="display:none;">
+                <h1 id="currentPlaylistTitle">Playlist Name</h1>
+                <div class="playlist-controls">
+                    <button class="btn btn-danger" id="deletePlaylistBtn"><i class="fas fa-trash"></i> Delete
+                        Playlist</button>
+                </div>
+
+                <input type="text" id="filterInput" placeholder="Filter songs in this playlist..."
+                    style="margin-top: 15px; max-width: 300px;">
+            </div>
+
+            <div id="songsContainer" class="songs-list">
+                <p class="placeholder-text">Select a playlist from the side to view songs.</p>
+            </div>
+        </main>
+    </div>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="playerContainer"></div>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/playlist.js"></script>
+</body>
+
+</html>
